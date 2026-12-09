@@ -1,0 +1,38 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: var(--ff-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--ff-mono), ui-monospace, monospace;
+  --color-accent: #2b45e8;
+  --color-mist: #f4f4f2;
+}
+
+html { scroll-behavior: smooth; }
+body { font-feature-settings: 'lnum' 1; }
+::selection { background: var(--color-accent); color: #fff; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+
+[data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); }
+[data-reveal][data-shown] { opacity: 1; transform: none; }
+
+@keyframes floaty { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-10px) } }
+@keyframes scan { 0% { top: 10% } 50% { top: 86% } 100% { top: 10% } }
+@keyframes travel { 0% { left: 0% } 85%,100% { left: 100% } }
+@keyframes grow { from { transform: scaleY(.08) } }
+@keyframes cell { 0%,100% { opacity: var(--o) } 50% { opacity: calc(var(--o) * .3) } }
+@keyframes blink { 50% { opacity: 0 } }
+@keyframes kenburns { from { transform: scale(1.04) } to { transform: scale(1) } }
+
+.anim-floaty { animation: floaty 7s ease-in-out infinite; }
+.anim-scan { animation: scan 4.5s ease-in-out infinite; }
+.anim-travel { animation: travel 5s cubic-bezier(.6,0,.3,1) infinite; }
+.anim-grow { transform-origin: bottom; animation: grow 1.4s cubic-bezier(.2,.8,.2,1) both; }
+.anim-cell { animation: cell 3.2s ease-in-out infinite; }
+.anim-blink { animation: blink 1s steps(1) infinite; }
+.anim-kenburns { animation: kenburns 1.6s cubic-bezier(.2,.7,.2,1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  [data-reveal] { opacity: 1; transform: none; }
+  html { scroll-behavior: auto; }
+}
