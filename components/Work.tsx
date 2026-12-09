@@ -171,6 +171,7 @@ const PERSONAL: Project[] = [
     body: 'A concept watch brand. The watch is built in 3D and turns, comes apart and glows in the dark as you scroll.',
     stack: 'Next.js, Three.js, React Three Fiber',
     shot: '/work/ilvane.jpg',
+    link: 'https://ilvane.netlify.app',
   },
   {
     title: 'Knolens',
@@ -178,6 +179,7 @@ const PERSONAL: Project[] = [
     body: 'A camera store I first built while learning, rebuilt with a shop, cart, checkout and order history.',
     stack: 'Next.js, Tailwind CSS',
     shot: '/work/knolens.jpg',
+    link: 'https://knolens.netlify.app',
   },
   {
     title: 'Varlo',
@@ -185,6 +187,7 @@ const PERSONAL: Project[] = [
     body: 'A concept smart controller for split air conditioners, with a thermostat dial you can drag.',
     stack: 'Next.js, Tailwind CSS',
     shot: '/work/varlo.jpg',
+    link: 'https://varlo.netlify.app',
   },
   {
     title: 'Kasa',
@@ -192,6 +195,7 @@ const PERSONAL: Project[] = [
     body: 'A concept app for learning Twi in short daily lessons with native speakers.',
     stack: 'Next.js, Tailwind CSS',
     shot: '/work/kasa.jpg',
+    link: 'https://kasaweb.netlify.app',
   },
   {
     title: 'SeatFlow',
