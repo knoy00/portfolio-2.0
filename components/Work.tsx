@@ -182,6 +182,14 @@ const PERSONAL: Project[] = [
     link: 'https://knolens.netlify.app',
   },
   {
+    title: 'Knolens Admin',
+    tag: 'Dashboard',
+    body: 'The admin side of the Knolens store: revenue, orders, stock and customers, with sortable tables, a chart and notifications. Checked with axe.',
+    stack: 'Next.js, TypeScript, Tailwind CSS',
+    shot: '/work/knolens-admin.jpg',
+    link: 'https://github.com/knoy00/knolens-admin',
+  },
+  {
     title: 'Varlo',
     tag: 'Product page',
     body: 'A concept smart controller for split air conditioners, with a thermostat dial you can drag.',
