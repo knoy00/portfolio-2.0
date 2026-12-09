@@ -187,7 +187,7 @@ const PERSONAL: Project[] = [
     body: 'The admin side of the Knolens store: revenue, orders, stock and customers, with sortable tables, a chart and notifications. Checked with axe.',
     stack: 'Next.js, TypeScript, Tailwind CSS',
     shot: '/work/knolens-admin.jpg',
-    link: 'https://github.com/knoy00/knolens-admin',
+    link: 'https://knolens-admin.netlify.app',
   },
   {
     title: 'Varlo',
