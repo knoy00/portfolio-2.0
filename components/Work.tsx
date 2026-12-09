@@ -174,6 +174,14 @@ const PERSONAL: Project[] = [
     link: 'https://ilvane.netlify.app',
   },
   {
+    title: 'Red Saturday',
+    tag: '3D, scroll',
+    body: 'An unofficial Manchester United fan concept in five chapters: match day, club history, the stadium, a season and the squad. Each one is told in 3D as you scroll. Checked with axe.',
+    stack: 'Next.js, Three.js, React Three Fiber',
+    shot: '/work/red-saturday.jpg',
+    link: 'https://github.com/knoy00/reds',
+  },
+  {
     title: 'Knolens',
     tag: 'Online store',
     body: 'A camera store I first built while learning, rebuilt with a shop, cart, checkout and order history.',
