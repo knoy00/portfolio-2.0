@@ -179,7 +179,7 @@ const PERSONAL: Project[] = [
     body: 'An unofficial Manchester United fan concept in five chapters: match day, club history, the stadium, a season and the squad. Each one is told in 3D as you scroll. Checked with axe.',
     stack: 'Next.js, Three.js, React Three Fiber',
     shot: '/work/red-saturday.jpg',
-    link: 'https://github.com/knoy00/reds',
+    link: 'https://topreds.netlify.app',
   },
   {
     title: 'Knolens',
