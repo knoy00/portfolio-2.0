@@ -24,6 +24,7 @@ export function PrimaryLink({ href, children, external = false, light = false }:
       }`}
     >
       {children}
+      {external && <span className="sr-only"> (opens in a new tab)</span>}
       <span className={`grid size-8 place-items-center transition group-hover:translate-x-0.5 ${light ? 'bg-zinc-950 text-white group-hover:bg-accent' : 'bg-white text-zinc-950'}`}>
         <ArrowRight />
       </span>
@@ -41,6 +42,7 @@ export function TextLink({ href, children, external = false, light = false }: { 
       }`}
     >
       {children}
+      {external && <span className="sr-only"> (opens in a new tab)</span>}
     </a>
   )
 }

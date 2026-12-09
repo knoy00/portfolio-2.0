@@ -211,7 +211,7 @@ function ProjectCard({ p, delay }: { p: Project; delay: number }) {
   return (
     <article data-reveal style={{ transitionDelay: `${delay}ms` }} className="group">
       <Box
-        {...(p.link ? { href: p.link, target: '_blank', rel: 'noreferrer', 'aria-label': `Visit ${p.title}` } : {})}
+        {...(p.link ? { href: p.link, target: '_blank', rel: 'noreferrer', tabIndex: -1, 'aria-hidden': true } : {})}
         className="relative block aspect-[4/3] overflow-hidden bg-mist transition-colors duration-500 group-hover:bg-[#ececea]"
       >
         {p.shot ? (
@@ -239,13 +239,14 @@ function ProjectCard({ p, delay }: { p: Project; delay: number }) {
         {p.link ? (
           <a href={p.link} target="_blank" rel="noreferrer" className="transition hover:text-accent">
             {p.title}
+            <span className="sr-only"> (opens in a new tab)</span>
           </a>
         ) : (
           p.title
         )}
       </h4>
       <p className="mt-1.5 text-sm leading-relaxed text-zinc-600">{p.body}</p>
-      <p className="mt-2 text-[13px] text-zinc-400">{p.stack}</p>
+      <p className="mt-2 text-[13px] text-zinc-500">{p.stack}</p>
     </article>
   )
 }

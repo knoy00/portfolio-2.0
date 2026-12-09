@@ -40,7 +40,7 @@ export function Hero() {
               <span className="bg-amber-100 px-2.5 py-1 text-[11px] font-semibold text-amber-800">Awaiting approval</span>
             </div>
             <table className="w-full text-left font-mono text-[11.5px] md:text-xs">
-              <thead className="bg-mist text-zinc-500">
+              <thead className="bg-mist text-zinc-600">
                 <tr>
                   {['Staff', 'Gross', 'SSNIT', 'PAYE', 'Net'].map((h, i) => (
                     <th key={h} className={`px-4 py-2.5 font-normal md:px-5 ${i ? 'text-right' : ''} ${i === 2 || i === 3 ? 'max-sm:hidden' : ''}`}>

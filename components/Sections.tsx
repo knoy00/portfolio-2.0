@@ -1,4 +1,4 @@
-import { HeaderShell } from './Client'
+import { HeaderShell, MobileMenu } from './Client'
 import { DataTable } from './DataTable'
 import { site } from './site'
 import { ArrowRight, PrimaryLink, SectionHead, TextLink, wrap } from './ui'
@@ -7,7 +7,7 @@ export function Nav() {
   return (
     <HeaderShell>
       <nav className={`${wrap} flex h-16 items-center justify-between gap-6 md:h-[72px]`}>
-        <a href="#top" className="flex items-center gap-2.5 text-[15px] font-bold tracking-tight">
+        <a href="#top" className="flex items-center gap-2.5 whitespace-nowrap text-[15px] font-bold tracking-tight">
           <span className="grid size-7 place-items-center bg-zinc-950 text-[11px] font-bold text-white">KY</span>
           {site.name}
         </a>
@@ -16,6 +16,7 @@ export function Nav() {
           <a href="#craft" className="transition hover:text-zinc-950">Craft</a>
           <a href="#process" className="transition hover:text-zinc-950">Process</a>
         </div>
+        <MobileMenu />
         <a href="#contact" className="bg-zinc-950 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-accent">
           Contact
         </a>
@@ -159,13 +160,13 @@ export function Contact() {
       <footer className="overflow-hidden bg-mist">
         <div className={`${wrap} pt-14`}>
           <div className="flex flex-wrap items-center justify-between gap-6 text-sm">
-            <span className="text-zinc-500">© 2026 {site.name}</span>
+            <span className="text-zinc-600">© 2026 {site.name}</span>
             <div className="flex gap-7 font-semibold">
               <a href={site.github} target="_blank" rel="noreferrer" className="group inline-flex items-center gap-1.5 transition hover:text-accent">
-                GitHub <ArrowRight className="size-3.5 transition group-hover:translate-x-0.5" />
+                GitHub<span className="sr-only"> (opens in a new tab)</span> <ArrowRight className="size-3.5 transition group-hover:translate-x-0.5" />
               </a>
               <a href={site.linkedin} target="_blank" rel="noreferrer" className="group inline-flex items-center gap-1.5 transition hover:text-accent">
-                LinkedIn <ArrowRight className="size-3.5 transition group-hover:translate-x-0.5" />
+                LinkedIn<span className="sr-only"> (opens in a new tab)</span> <ArrowRight className="size-3.5 transition group-hover:translate-x-0.5" />
               </a>
               <a href={`mailto:${site.email}`} className="group inline-flex items-center gap-1.5 transition hover:text-accent">
                 Email <ArrowRight className="size-3.5 transition group-hover:translate-x-0.5" />
