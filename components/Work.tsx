@@ -180,11 +180,11 @@ const PERSONAL: Project[] = [
     shot: '/work/knolens.jpg',
   },
   {
-    title: 'Vela',
+    title: 'Varlo',
     tag: 'Product page',
     body: 'A concept smart controller for split air conditioners, with a thermostat dial you can drag.',
     stack: 'Next.js, Tailwind CSS',
-    shot: '/work/vela.jpg',
+    shot: '/work/varlo.jpg',
   },
   {
     title: 'Kasa',
