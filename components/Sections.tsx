@@ -148,7 +148,7 @@ export function Contact() {
               <PrimaryLink href={`mailto:${site.email}`} light>
                 Email me
               </PrimaryLink>
-              <TextLink href={site.cv} light>
+              <TextLink href={site.cv} external light>
                 Download CV
               </TextLink>
             </div>

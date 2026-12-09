@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kelvin Nana Osei Yeboah CV</title>
+<style>
+  @page { size: A4; margin: 13mm 15mm 12mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Calibri, Carlito, Arial, sans-serif; font-size: 10pt; line-height: 1.32; font-variant-ligatures: none; font-feature-settings: "liga" 0, "clig" 0; color: #1a1a1a; }
+  h1 { margin: 0; font-size: 22pt; font-weight: 700; letter-spacing: 0.01em; line-height: 1.1; }
+  .role { margin: 3pt 0 0; font-size: 12pt; color: #2b45e8; font-weight: 600; }
+  .contact { margin: 6pt 0 0; font-size: 10pt; color: #333; }
+  .contact a { color: inherit; text-decoration: none; }
+  h2 { margin: 11pt 0 4pt; padding-bottom: 2pt; border-bottom: 1px solid #c9c9c9; font-size: 11.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #111; }
+  p { margin: 0 0 4pt; }
+  ul { margin: 2pt 0 4pt; padding-left: 14pt; }
+  li { margin: 0 0 1.5pt; }
+  .job { margin-top: 6pt; }
+  h2, h3, .head { break-after: avoid-page; }
+  li { break-inside: avoid-page; }
+  .head { display: flex; justify-content: space-between; gap: 12pt; font-weight: 700; font-size: 11pt; }
+  .head .date { font-weight: 600; white-space: nowrap; color: #333; }
+  .sub { color: #444; font-style: italic; margin: 0 0 2pt; }
+  h3 { margin: 5pt 0 1pt; font-size: 10.5pt; font-weight: 700; }
+  .stack { margin: 1pt 0 0; font-size: 9.8pt; color: #444; }
+  .skills p { margin: 0 0 2.5pt; }
+  .skills b, .stack b { color: #111; }
+  a { color: #2b45e8; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<h1>Kelvin Nana Osei Yeboah</h1>
+<p class="role">Frontend and Mobile Developer</p>
+<p class="contact">Ghana | +233 54 688 7850 | +233 50 193 9533 | <a href="mailto:kelvin.oy16@gmail.com">kelvin.oy16@gmail.com</a> | <a href="https://www.linkedin.com/in/knoy00/">linkedin.com/in/knoy00</a> | <a href="https://github.com/knoy00">github.com/knoy00</a></p>
+
+<h2>Summary</h2>
+<p>Frontend developer who builds production web applications for identity, address and employment verification products. At Agregar Technologies I lead the frontend of an employment verification platform, built an identity capture app that runs machine learning in the browser, and ship dashboards and product websites used by real clients. I also designed and built a complete payroll and HR system on my own, from database to interface, and build mobile apps with React Native and Expo. I work well with remote backend teams: I write API requirement documents, settle open questions in writing and keep notes anyone can pick up.</p>
+
+<h2>Skills</h2>
+<div class="skills">
+  <p><b>Languages:</b> TypeScript, JavaScript, SQL, HTML, CSS</p>
+  <p><b>Frontend:</b> React 19, Next.js (App Router), Vue 3, Nuxt 3, Redux Toolkit, RTK Query, Pinia, Tailwind CSS, Radix UI, shadcn/ui, PrimeVue, Framer Motion, Three.js, React Three Fiber</p>
+  <p><b>Mobile:</b> React Native, Expo, Expo Router, React Navigation, Reanimated, Expo SecureStore</p>
+  <p><b>Backend:</b> Node.js, Express, Prisma, PostgreSQL, MySQL, Firebase, REST API design, JWT and cookie authentication, TOTP multi-factor authentication, WebSockets, Socket.IO</p>
+  <p><b>Data, maps and ML:</b> ApexCharts, ECharts, Chart.js, amCharts, Leaflet, Google Maps, Mapbox GL, MediaPipe, ONNX Runtime Web (YOLOv8)</p>
+  <p><b>Testing and tools:</b> Vitest, Playwright, Supertest, Testing Library, Git, GitHub Actions, Postman</p>
+  <p><b>Deployment and CMS:</b> Netlify, Vercel, Render, Neon Postgres, Sanity CMS</p>
+</div>
+
+<h2>Experience</h2>
+
+<div class="job">
+  <div class="head"><span>Frontend Developer, Agregar Technologies</span><span class="date">Jun 2025 – Present</span></div>
+  <p class="sub">Identity, address and employment verification technology, Ghana</p>
+
+  <h3>EmpVerify: employment verification platform (frontend lead)</h3>
+  <ul>
+    <li>Own the frontend of a large web app where companies open background checks, verifiers work the cases, and finance, executive, regulator and compliance users each get their own dashboard.</li>
+    <li>Built a typed API layer with RTK Query covering more than 300 backend endpoints across more than 250 routes.</li>
+    <li>Added role-based guards that send each of 10+ user types to the right dashboard and block everything else.</li>
+    <li>Built bulk education verification: a registrar form with email-code login, saved drafts, per-row error handling and document upload, plus a staff batch builder, approval flow and redaction editor.</li>
+    <li>Delivered SLA clocks, live polling, a risk heatmap and multi-step case creation with signature capture; moved the dashboard from Django to Next.js.</li>
+  </ul>
+  <p class="stack"><b>Tech:</b> Next.js 16, React 19, TypeScript, Redux Toolkit, RTK Query, Tailwind CSS, Leaflet, ApexCharts</p>
+
+  <h3>Ghana Card KYC capture app</h3>
+  <ul>
+    <li>Built a mobile-first web app where people photograph their Ghana Card, passport or driver's licence and complete a live selfie check before upload (live at centralkyc.netlify.app).</li>
+    <li>Ran a YOLOv8 document detector in the browser with ONNX Runtime Web, tuned for low-end phones.</li>
+    <li>Added liveness checks with random head-turn and blink prompts using MediaPipe face landmarks, and on-device sharpness, resolution and document-type checks.</li>
+    <li>Added submission guards, step recovery and capture telemetry for production debugging, covered by 48 test files.</li>
+  </ul>
+  <p class="stack"><b>Tech:</b> Next.js 15, React 19, TypeScript, MediaPipe, ONNX Runtime Web, Tailwind CSS, Vitest</p>
+
+  <h3>Verification and compliance dashboards</h3>
+  <ul>
+    <li>Geofy: address verification dashboard with real-time notifications over WebSockets, Google Maps for client addresses, 4DGIS for 3D address views and API error handling through Redux.</li>
+    <li>Autheo Video KYC: dashboard where teams run and review identity checks over live video, using Socket.IO.</li>
+    <li>Transaction Monitor: anti-money-laundering console for mobile money, with alerts, cases, STR and CTR reports, rules and model monitoring.</li>
+    <li>Primus and a verification operations dashboard (team of two, Nuxt 3): cases, field agents, clients, payments and audit logs, with role-aware route middleware, about 65 API service functions and Pinia stores as the single source of truth.</li>
+  </ul>
+  <p class="stack"><b>Tech:</b> Next.js, Nuxt 3, Vue 3, TypeScript, Redux Toolkit, Pinia, Socket.IO, ApexCharts, ECharts, Google Maps, Mapbox GL</p>
+
+  <h3>Company and product websites</h3>
+  <ul>
+    <li>Built agregartech.com: 33 routes, including 13 industry landing pages from one shared design system, with a Sanity CMS blog, structured data, sitemap and canonical URLs, and analytics that load only after cookie consent.</li>
+    <li>Built the product websites for Autheo, Qore, Geofy and EmpVerify.</li>
+    <li>Write API requirement documents for the backend team, take part in code reviews and testing, and plan phased refactors on review branches.</li>
+  </ul>
+  <p class="stack"><b>Tech:</b> Next.js 16, React 19, Tailwind CSS, Framer Motion, Sanity</p>
+</div>
+
+<div class="job">
+  <div class="head"><span>Frontend Developer, Cocoa Marketing Company</span><span class="date">Sep 2021 – Sep 2022</span></div>
+  <p class="sub">Ghana</p>
+  <ul>
+    <li>Built a web application with my team to record and track company data, using React, JavaScript and TypeScript.</li>
+    <li>Worked with the design team on a desktop application that helps staff communicate and share data.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="head"><span>Software Intern, Absa Bank Ghana</span><span class="date">May 2018 – Aug 2018, Jun 2019 – Aug 2019</span></div>
+  <p class="sub">Two internships, Ghana</p>
+  <ul>
+    <li>Maintained and improved reusable interface components, working with backend developers and UI/UX designers.</li>
+    <li>Supported the team's work on security measures to protect data, and tested and debugged applications to find and fix errors.</li>
+  </ul>
+</div>
+
+<h2>Projects</h2>
+
+<div class="job">
+  <div class="head"><span>Akrivis: Payroll and HR System for Ghana</span><span class="date">Full stack, solo build</span></div>
+  <p class="sub">Live demo: ghana-pay.netlify.app</p>
+  <ul>
+    <li>Payroll platform built around separation of duties, so no single person can change pay, approve it and release the money; eight user roles.</li>
+    <li>Tax engine for Ghana PAYE and SSNIT (Tier 1 and Tier 2), overtime, bonus tax and proration, using integer pesewas to avoid rounding errors.</li>
+    <li>TOTP multi-factor authentication, rotating refresh tokens with reuse detection, CSRF protection, maker-checker approvals and an append-only, hash-chained audit log enforced by database triggers.</li>
+    <li>Bank payment files (CSV and ISO 20022), payslip PDFs and statutory schedules; about 75 API routes, 20 data models and more than 150 automated tests.</li>
+  </ul>
+  <p class="stack"><b>Tech:</b> Express 5, TypeScript, Prisma, PostgreSQL, Next.js 16, React 19, Tailwind CSS, Vitest, Playwright, GitHub Actions</p>
+</div>
+
+<div class="job">
+  <div class="head"><span>SeatFlow: Event Seat Booking App</span><span class="date">Mobile and backend, in progress</span></div>
+  <ul>
+    <li>React Native app built with Expo Router for browsing events, booking seats and joining waitlists, with secure token storage in Expo SecureStore.</li>
+    <li>Node.js booking API using database transactions and idempotency keys so a seat cannot be double-booked or charged twice, plus a scheduled job that releases expired bookings.</li>
+  </ul>
+  <p class="stack"><b>Tech:</b> React Native, Expo, TypeScript, Express 5, Prisma, PostgreSQL, JWT, node-cron</p>
+</div>
+
+<div class="job">
+  <div class="head"><span>Personal web projects</span><span class="date">Next.js, Three.js</span></div>
+  <ul>
+    <li>Knolens, a camera store with shop, cart, checkout and order history; Ilvane, a 3D watch page that turns and comes apart as you scroll; Vela and Kasa, two product landing pages.</li>
+  </ul>
+</div>
+
+<h2>Education</h2>
+<div class="job">
+  <div class="head"><span>Software Engineering, IPMC University College</span><span class="date">Feb 2025</span></div>
+</div>
+<div class="job">
+  <div class="head"><span>B.Sc. Accounting, Central University College</span><span class="date">Sep 2021</span></div>
+</div>
+
+</body>
+</html>
